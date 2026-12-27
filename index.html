@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pain service, ECITY</title>
-<meta name="theme-color" content="#0A2342">
+<meta name="theme-color" content="#3A1050">
 <meta name="apple-mobile-web-app-title" content="Pain ECITY">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root { --navy:#0A2342; --navy-light:#13355f; --teal:#00897B; --teal-dark:#00695C; --tint:#9FD8D1; --gold:#B8860B; --gold-bg:#FFF8E1; --bg:#F0F4F8; --card:#fff;
+:root { --navy:#3A1050; --navy-light:#6B2A86; --teal:#83309A; --teal-dark:#6A1F7C; --tint:#E3C4EE; --gold:#B8860B; --gold-bg:#FFF8E1; --bg:#F0F4F8; --card:#fff;
   --border:#D5DEE8; --text:#1A2B42; --muted:#55647A; --danger:#C62828; --danger-bg:#FFEBEE; --warn:#A84300; --warn-bg:#FFF3E0; --ok:#2E7D32; --ok-bg:#E8F5E9; }
 * { box-sizing:border-box; margin:0; padding:0; }
 body { font-family:'DM Sans',system-ui,sans-serif; background:var(--bg); color:var(--text); font-size:15px; line-height:1.45; -webkit-font-smoothing:antialiased; }
@@ -671,7 +671,7 @@ async function vWork(m) {
 function vDept(m) {
 if (!S.dept) m.innerHTML = '';
 const AT = S.deptAt = S.deptAt || { per: 90, fam: '', tab: 'overview' }, host = document.createElement('div'), root = host.attachShadow({ mode: 'open' }), look = document.createElement('style');
-host.className = 'dept'; look.textContent = `:host{--bg:#fff;--page:#fff;--band:#eef4fc;--ink:#0a2342;--ink2:#4a5b72;--line:#dbe4ef;--blue:#257de0;--gold:#c08a00;--blueS:#cfe1f8;--none:#e8eef6;--noneL:#c3d0e0;--r1:#a9cbf5;--tip:#0a2342;--tipt:#fff;
+host.className = 'dept'; look.textContent = `:host{--bg:#fff;--page:#fff;--band:#eef4fc;--ink:#3A1050;--ink2:#4a5b72;--line:#dbe4ef;--blue:#257de0;--gold:#c08a00;--blueS:#cfe1f8;--none:#e8eef6;--noneL:#c3d0e0;--r1:#a9cbf5;--tip:#3A1050;--tipt:#fff;
 --E:#257de0;--L:#ee7fac;--N:#6a4ce2;--C:#00a9c0;--I:#b07a2a;--O:#8794a8;--v:#d9622b;--g:#0b9e6e;--a:#eda800;--b:#dc3c3d;--h:37,125,224;--h2:106,76,226;color-scheme:light}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 :host{display:block;margin:0;background:var(--page);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
@@ -679,7 +679,7 @@ host.className = 'dept'; look.textContent = `:host{--bg:#fff;--page:#fff;--band:
 .seg{display:flex;background:var(--band);border-radius:12px;padding:3px;width:max-content;max-width:100%}.seg button{border:0;background:none;color:var(--ink2);font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:10px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 .seg.wrap{flex-wrap:wrap;margin:0 0 18px}.seg.wrap button{font-size:14px;padding:0 13px;min-height:44px}
 button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-header{background:linear-gradient(180deg,#0a2342,#12386b);color:#fff;padding:30px 0 34px;--ink:#fff;--ink2:#c3d3e8;--none:rgba(255,255,255,.16);--g:#2fc08f;--a:#f3bb2c;--b:#f0686a}
+header{background:linear-gradient(180deg,#3A1050,#5a2075);color:#fff;padding:30px 0 34px;--ink:#fff;--ink2:#c3d3e8;--none:rgba(255,255,255,.16);--g:#2fc08f;--a:#f3bb2c;--b:#f0686a}
 header>.w:first-child{display:flex;gap:36px;align-items:center;justify-content:space-between}
 .by{margin:0 0 8px;color:#f2cf73;font-size:15px;font-weight:600}h1{font-size:clamp(30px,4.2vw,50px);line-height:1.06;letter-spacing:-.028em;margin:0 0 14px;max-width:19ch;text-wrap:balance}
 .lede{margin:0;font-size:17px;color:#c3d3e8;max-width:58ch}#ring{flex:none}
@@ -717,7 +717,7 @@ summary{cursor:pointer;color:var(--blue);font-weight:600;min-height:44px;display
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 [hidden]{display:none!important}
 
-#msg button,#fresh button,.by button{font:inherit;font-weight:600;min-height:44px;border:0;cursor:pointer;color:#fff}#msg button{padding:0 18px;border-radius:12px;background:#fff;color:#0a2342;margin-top:14px}#msg p{margin:10px 0 0;max-width:60ch}#fresh{margin:6px 0 0;font-size:14px}#fresh button,.by button{background:none;padding:0;text-decoration:underline;text-underline-offset:3px}#fresh button{margin-left:10px}.by{margin:-10px 0 2px}.by button{color:#f2cf73}#msg button:focus-visible,#fresh button:focus-visible,.by button:focus-visible{outline-color:#f2cf73}
+#msg button,#fresh button,.by button{font:inherit;font-weight:600;min-height:44px;border:0;cursor:pointer;color:#fff}#msg button{padding:0 18px;border-radius:12px;background:#fff;color:#3A1050;margin-top:14px}#msg p{margin:10px 0 0;max-width:60ch}#fresh{margin:6px 0 0;font-size:14px}#fresh button,.by button{background:none;padding:0;text-decoration:underline;text-underline-offset:3px}#fresh button{margin-left:10px}.by{margin:-10px 0 2px}.by button{color:#f2cf73}#msg button:focus-visible,#fresh button:focus-visible,.by button:focus-visible{outline-color:#f2cf73}
 `;
 root.innerHTML = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="hat" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="6" style="fill:var(--noneL)"/></pattern></defs></svg>
 <div id="dept">
